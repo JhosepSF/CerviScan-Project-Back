@@ -1,0 +1,37 @@
+# Dependencias mínimas para desarrollo local (sin ML completo)
+# Versiones con binarios precompilados para Windows
+
+# Django Core
+Django==5.0.1
+djangorestframework==3.14.0
+django-cors-headers==4.3.1
+django-filter==23.5
+
+
+# Machine Learning (versiones con wheels binarios)
+numpy
+scikit-learn
+Pillow
+torch
+torchvision
+
+# PDF Generation
+reportlab
+
+# Celery & Redis
+celery
+redis
+
+# Utilities
+python-dotenv==1.0.0
+pytz==2024.1
+
+# Monitoring & Logging
+django-extensions==3.2.3
+
+# Authentication & Security
+djangorestframework-simplejwt==5.3.1
+django-auditlog==2.3.0
+
+# Development
+ipython
